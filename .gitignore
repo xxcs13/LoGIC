@@ -1,0 +1,11 @@
+data/
+__pycache__/
+graphs/
+logs/
+.vscode/
+.claude/
+CLAUDE.md
+*.pdf
+tests/
+paper/
+eval/**/*.log
