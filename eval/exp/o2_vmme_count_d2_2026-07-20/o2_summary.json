@@ -1,0 +1,30 @@
+{
+ "N": 28,
+ "design2_correct": 9,
+ "holistic_correct": 15,
+ "design1_correct": 9,
+ "holistic_correct_note": "15/28 on THIS 2026-07-18 own_baseline dump; task-referenced 10/28 is from the 2026-07-16 stack (pre-dating this dump).",
+ "fired": 18,
+ "recover": 4,
+ "breaks": 10,
+ "net_vs_holistic": -6,
+ "noop": 0,
+ "noop_reason_breakdown": {},
+ "evaluable_N": 28,
+ "evaluable_design2": 9,
+ "evaluable_holistic": 15,
+ "evaluable_note": "13/28 rows are frame-cache-miss no-ops (no prebuilt PE index; 360/900 VideoMME videos cached). The full-28 cell is inflated by holistic passthrough on those; the informative signal is net recover-break on the evaluable rows.",
+ "count_distribution": {
+  "0": 8,
+  "1": 6,
+  "2": 7,
+  "3": 2,
+  "4": 1,
+  "6": 1,
+  "7": 1,
+  "10": 1,
+  "11": 1
+ },
+ "killed": true,
+ "beats_holistic": false
+}

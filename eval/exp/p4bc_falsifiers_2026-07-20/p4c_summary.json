@@ -1,0 +1,29 @@
+{
+ "n": 206,
+ "repro_match": 206,
+ "repro_cell": 166,
+ "dump_cell": 166,
+ "variant_cell": 167,
+ "n_diff": 4,
+ "recover": 2,
+ "break_": 1,
+ "both_wrong": 1,
+ "both_right": 0,
+ "verdict": "SURVIVES",
+ "chosen_plateau": {
+  "mean": 35.359223300970875,
+  "median": 36.0,
+  "p10": 19.0,
+  "p90": 53.0,
+  "min": 9.0,
+  "max": 58.0
+ },
+ "null_plateau": {
+  "mean": 34.75242718446602,
+  "median": 35.5,
+  "p10": 17.0,
+  "p90": 53.0,
+  "min": 7.0,
+  "max": 58.0
+ }
+}

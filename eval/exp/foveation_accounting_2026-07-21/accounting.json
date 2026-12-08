@@ -1,0 +1,144 @@
+{
+  "constants": {
+    "T_tok": 16384,
+    "block_pixels": 784,
+    "min_pixels_blocks": 16,
+    "video_max_pixels_blocks": 587,
+    "uniform_frames": 450,
+    "B_L2": 587,
+    "B_L0": 16,
+    "tok_L2": 293.5,
+    "tok_L0": 8.0,
+    "crossover_S_native_fits": 55.8
+  },
+  "S_distribution": {
+    "n": 150,
+    "min": 2,
+    "q1": 37,
+    "median": 53.0,
+    "q3": 69,
+    "max": 96,
+    "mean": 53.2
+  },
+  "current_allocation": [
+    {
+      "path": "PE |S|=37 (q1)",
+      "nframes": 37,
+      "blocks_per_frame": 587,
+      "llm_tokens_per_frame": 293.5,
+      "total_llm_tokens": 10860,
+      "budget_util_pct": 66.3,
+      "capped_at_native": true
+    },
+    {
+      "path": "PE |S|=53 (median)",
+      "nframes": 53,
+      "blocks_per_frame": 587,
+      "llm_tokens_per_frame": 293.5,
+      "total_llm_tokens": 15556,
+      "budget_util_pct": 94.9,
+      "capped_at_native": true
+    },
+    {
+      "path": "PE |S|=68 (q3)",
+      "nframes": 68,
+      "blocks_per_frame": 481.9,
+      "llm_tokens_per_frame": 240.9,
+      "total_llm_tokens": 16384,
+      "budget_util_pct": 100.0,
+      "capped_at_native": false
+    },
+    {
+      "path": "PE |S|=96 (max)",
+      "nframes": 96,
+      "blocks_per_frame": 341.3,
+      "llm_tokens_per_frame": 170.7,
+      "total_llm_tokens": 16384,
+      "budget_util_pct": 100.0,
+      "capped_at_native": false
+    },
+    {
+      "path": "uniform 450",
+      "nframes": 450,
+      "blocks_per_frame": 72.8,
+      "llm_tokens_per_frame": 36.4,
+      "total_llm_tokens": 16384,
+      "budget_util_pct": 100.0,
+      "capped_at_native": false
+    }
+  ],
+  "representative_frontier": [
+    {
+      "S": 37,
+      "l2_tokens_native": 10860,
+      "residual_after_L2": 5524,
+      "n_L0_coverage_fit": 691,
+      "l2_blocks_if_450cov": 691.0,
+      "l2_native_plus_450cov_tokens": 14460,
+      "fits_native_plus_full_cov": true,
+      "detections_alone_over_budget": false
+    },
+    {
+      "S": 53,
+      "l2_tokens_native": 15556,
+      "residual_after_L2": 828,
+      "n_L0_coverage_fit": 104,
+      "l2_blocks_if_450cov": 482.4,
+      "l2_native_plus_450cov_tokens": 19156,
+      "fits_native_plus_full_cov": false,
+      "detections_alone_over_budget": false
+    },
+    {
+      "S": 68,
+      "l2_tokens_native": 19958,
+      "residual_after_L2": -3574,
+      "n_L0_coverage_fit": 0,
+      "l2_blocks_if_450cov": 376.0,
+      "l2_native_plus_450cov_tokens": 23558,
+      "fits_native_plus_full_cov": false,
+      "detections_alone_over_budget": true
+    },
+    {
+      "S": 96,
+      "l2_tokens_native": 28176,
+      "residual_after_L2": -11792,
+      "n_L0_coverage_fit": 0,
+      "l2_blocks_if_450cov": 266.3,
+      "l2_native_plus_450cov_tokens": 31776,
+      "fits_native_plus_full_cov": false,
+      "detections_alone_over_budget": true
+    }
+  ],
+  "frontier_over_150_rows": {
+    "l2_tokens_native": {
+      "min": 587,
+      "q1": 10860,
+      "median": 15556.0,
+      "q3": 19958,
+      "max": 28176
+    },
+    "residual_after_L2": {
+      "min": -11792,
+      "q1": -3868,
+      "median": 828.0,
+      "q3": 5524,
+      "max": 15797
+    },
+    "n_L0_coverage_fit": {
+      "min": 0,
+      "q1": 0,
+      "median": 104.0,
+      "q3": 691,
+      "max": 1975
+    },
+    "l2_blocks_if_450cov": {
+      "min": 266.3,
+      "q1": 370.6,
+      "median": 482.4,
+      "q3": 691.0,
+      "max": 12784.0
+    }
+  },
+  "n_rows_detections_over_budget": 68,
+  "n_rows_cannot_fit_native_plus_full_450_coverage": 101
+}

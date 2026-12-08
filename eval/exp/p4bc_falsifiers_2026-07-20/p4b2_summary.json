@@ -1,0 +1,37 @@
+{
+ "mlvu": {
+  "name": "MLVU",
+  "n": 259,
+  "abstain": 0,
+  "repro_fireset_match": 258,
+  "fired_dep": 16,
+  "fired_var": 15,
+  "overlap": 13,
+  "union": 18,
+  "recover_either": 2,
+  "break_either": 2,
+  "net_either": 0,
+  "recover_both": 0,
+  "break_both": 0,
+  "identical_order": 159,
+  "mean_ktau": 0.8725868725868726
+ },
+ "videomme": {
+  "name": "VideoMME",
+  "n": 89,
+  "abstain": 0,
+  "repro_fireset_match": 89,
+  "fired_dep": 8,
+  "fired_var": 9,
+  "overlap": 7,
+  "union": 10,
+  "recover_either": 2,
+  "break_either": 1,
+  "net_either": 1,
+  "recover_both": 0,
+  "break_both": 0,
+  "identical_order": 63,
+  "mean_ktau": 0.550561797752809
+ },
+ "verdict": "SURVIVES"
+}

@@ -1,0 +1,3018 @@
+[
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "moved from the bottom right to the top right",
+   "moved to the center",
+   "moved to the top left",
+   "moved to the bottom left",
+   "moved to the center bottom"
+  ],
+  "question": "In what order did the movement occur in the focused image within the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "size_mismatch",
+  "n_vlm_events": 6,
+  "n_regex_events": 5
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire",
+  "reason": null,
+  "vlm_events": [
+   "Creating basic background",
+   "Add a few flowers to the painting",
+   "Building up the texture of the painting even more",
+   "Drawing the pads of the water lilies"
+  ],
+  "question": "What's the correct order of the following events?\n1. Creating basic background.\n2. Add a few flowers to the painting.\n3. Building up the texture of the painting even more.\n4. Drawing the pads of the water lilies."
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Warren Buffett",
+   "Morris Pearl",
+   "Elon Musk",
+   "Jeff Bezos"
+  ],
+  "question": "What is the correct order in which the billionaires appear in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire",
+  "reason": null,
+  "vlm_events": [
+   "Mechanical weathering",
+   "Chemical weathering",
+   "Biological weathering"
+  ],
+  "question": "What's the order of the following types of weathering in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Asia moved southwards",
+   "Two continents collided",
+   "Creatures were separated by intense current",
+   "Creatures moved to the islands",
+   "Creatures were separated by intense current and live separately"
+  ],
+  "question": "What's the correct order of these following events?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "size_mismatch",
+  "n_vlm_events": 6,
+  "n_regex_events": 5
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "United States",
+   "United Kingdom",
+   "United States",
+   "United Kingdom"
+  ],
+  "question": "What was the order of countries that finished first for each leg of the relay race in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Zhang",
+   "Ma",
+   "Zhang",
+   "Ma"
+  ],
+  "question": "Among the four matches, in which order do the two athletes consecutively appear back to the Rio2016 board?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "unresolved_text"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 0.667,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire",
+  "reason": null,
+  "vlm_events": [
+   "Showcasing the work",
+   "Starting from the center",
+   "Mastering curves",
+   "Navigating small areas and mistakes",
+   "Sharing the creations"
+  ],
+  "question": "According to this video, in which order do the following events happen?\n(a) Showcasing the work.\n(b) Starting from the center.\n(c) Mastering curves.\n(d) Navigating small areas and mistakes.\n(e) Sharing the creations."
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire",
+  "reason": null,
+  "vlm_events": [
+   "Weaving in the ends",
+   "Crocheting a single crochet",
+   "Finishing the handcraft",
+   "Making a slip knot",
+   "Crocheting a chain"
+  ],
+  "question": "According to the video, what is the chronological order in which the following actions occur?\n(a) Weaving in the ends.\n(b) Crocheting a single crochet.\n(c) Finishing the handcraft.\n(d) Making a slip knot.\n(e) Crocheting a chain."
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Gin",
+   "hand wipes",
+   "AirTag",
+   "EarPods",
+   "Sleep Master mask",
+   "water bottle",
+   "Passport",
+   "freckle pen",
+   "Earpods",
+   "Tarot card",
+   "lip balm",
+   "sponge"
+  ],
+  "question": "Which of the following options correctly orders the items according to their order in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Dog walkers",
+   "Motorcycle riders",
+   "Skateboarders",
+   "The man in the car",
+   "The man carrying the boxes through the door",
+   "The two women in red",
+   "People with violins",
+   "People on motorcycles",
+   "People with umbrellas"
+  ],
+  "question": "What is the correct order in which the characters appear in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Study in the library",
+   "Eat lunch",
+   "Work out at the gym",
+   "Do interviews"
+  ],
+  "question": "Which of the following options has the correct sequence of events sort of appearing in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Eating",
+   "Having a rest",
+   "Sweeping the floor",
+   "Taking a shower",
+   "Having lunch",
+   "Studying",
+   "Working out in the gym",
+   "Taking a shower",
+   "Eating",
+   "Cleaning up the house",
+   "Having dinner",
+   "Hanging out"
+  ],
+  "question": "Which of the following options correctly sorts the sequence of events in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "burpees",
+   "jump squats",
+   "push-ups"
+  ],
+  "question": "In what order do burpees, jump squats and push-ups appear in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire",
+  "reason": null,
+  "vlm_events": [
+   "The rape of Persephone",
+   "Apollo and Daphne",
+   "David",
+   "Aeneas, Anchises, and Ascanius fleeing Troy"
+  ],
+  "question": "As depicted in the video, in what order does the author present Bernini's four masterpieces created for Borghese in a single scene?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Spiritual leaders",
+   "Neuroscientists",
+   "Entrepreneurs",
+   "Physicists"
+  ],
+  "question": "What kind of experts does Kmele consult in sequence in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 0.333,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Venus",
+   "Jupiter",
+   "Neptune"
+  ],
+  "question": "In what order are the following planets introduced in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Chemical weapons and poisons",
+   "Biological weapons",
+   "Landmines",
+   "Laser weapons",
+   "Expanding and exploding bullets",
+   "Flamethrowers and flame weapons",
+   "Weapons that spawn non-detectable fragments",
+   "Cluster bombs"
+  ],
+  "question": "What is the order in which the restrictions on the use of weapons under international law are introduced in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "The court receives case materials",
+   "defense attorneys meet with clients",
+   "key witnesses testify",
+   "prosecutors compile evidence lists",
+   "The police arrested two suspects",
+   "the prosecutor discussed the case together",
+   "the defense lawyer discussed the composition of the jury",
+   "the prosecutor produced a gun as evidence",
+   "Detectives collect evidence from the scene",
+   "prosecutors and police meet to discuss the case",
+   "during court arguments",
+   "the defense raises objections to the evidence",
+   "Psychology experts testify in court",
+   "the prosecutor takes out a gun as evidence",
+   "the defense lawyer discusses the composition of the jury",
+   "the prosecutor discusses the case together"
+  ],
+  "question": "Which of the following is the correct order of events in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Discussion of Are NFT securities",
+   "examples of NBA Top shots",
+   "an introduction to what NFT is",
+   "followed by examples of Bored Ape"
+  ],
+  "question": "Which of the following options correctly sorts the order in which events appear in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "size_mismatch",
+  "n_vlm_events": 5,
+  "n_regex_events": 4
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire",
+  "reason": null,
+  "vlm_events": [
+   "Solving the middle layer",
+   "Matching corner pieces with the center",
+   "Solving the yellow",
+   "Solving the white",
+   "Solving the cube"
+  ],
+  "question": "In which order are the following steps introduced in this video?\n(a) Solving the middle layer.\n(b) Matching corner pieces with the center.\n(c) Solving the yellow.\n(d) Solving the white.\n(e) Solving the cube."
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Different types of grills",
+   "Venting",
+   "Lighting considerations",
+   "Cooking options",
+   "Outdoor kitchen configurations"
+  ],
+  "question": "In what sequence are the following topics introduced in this video?\n(a) Different types of grills.\n(b) Venting.\n(c) Lighting considerations.\n(d) Cooking options.\n(e) Outdoor kitchen configurations."
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "400m run",
+   "shot put",
+   "110m hurdles",
+   "100m run",
+   "long jump"
+  ],
+  "question": "Which of the following options correctly sequences the order in which the competition items appear in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Rice balls",
+   "Cheese slices",
+   "Bread slices"
+  ],
+  "question": "Could you please specify the order for food preparation as shown in the video? Which of the following sequences is accurate?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Cubed",
+   "Inspected",
+   "Cut into strips",
+   "Breaded and fried"
+  ],
+  "question": "What is the correct order for processing cod in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Walking",
+   "Eating",
+   "Hanging laundry",
+   "Watching friends unbox watches."
+  ],
+  "question": "Which of the following options correctly sorts the sequence of events in the video?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "unresolved_text",
+  "vlm_events": [
+   "Feed the ducks",
+   "feed the chickens",
+   "check on the cattle",
+   "feed the pigs"
+  ],
+  "question": "Which of the following options is correct in chronological order of the male protagonist's daily life trajectory?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": true,
+  "verdict": "new_fire_invalid",
+  "reason": "not_permutation",
+  "vlm_events": [
+   "Gym workout",
+   "Outdoor bison watching together",
+   "Breakfast"
+  ],
+  "question": "Which of the following is the correct chronological order of what Bart does on his first day in the video after arriving in Salt Lake City?"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "videomme",
+  "regex_fired": false,
+  "vlm_fired": false,
+  "verdict": "both_abstain"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "unresolved_text"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "unresolved_text"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "unresolved_text"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 0.5,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 0.5,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 0.5,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": false,
+  "verdict": "vlm_refused"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "verdict": "unresolved_text"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "order_differs"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ },
+ {
+  "benchmark": "mlvu",
+  "regex_fired": true,
+  "vlm_fired": true,
+  "text_jaccard_min": 1.0,
+  "verdict": "equivalent"
+ }
+]

@@ -1,0 +1,814 @@
+[
+ {
+  "video": "lmlw4NNZBbw",
+  "question": "How many times does the interviewed girl appear in the video?",
+  "gold": "C",
+  "holistic": "C",
+  "candidates": [
+   "A. 4.",
+   "B. 1.",
+   "C. 2.",
+   "D. 3."
+  ],
+  "phrase": "the interviewed girl",
+  "numeric_options": {
+   "A": 4,
+   "B": 1,
+   "C": 2,
+   "D": 3
+  },
+  "count": 2,
+  "letter": "C",
+  "pred_d2": "C",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": true,
+  "tau": 0.031663984060287476,
+  "n_frames": 64,
+  "n_above_null": 27
+ },
+ {
+  "video": "n7q1yYzx2g8",
+  "question": "How many times do the two people in the video give different answers to the question?",
+  "gold": "B",
+  "holistic": "A",
+  "candidates": [
+   "A. 4.",
+   "B. 3.",
+   "C. 6.",
+   "D. 5."
+  ],
+  "phrase": "the two people in the video give different answers to the question",
+  "numeric_options": {
+   "A": 4,
+   "B": 3,
+   "C": 6,
+   "D": 5
+  },
+  "count": 2,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": false,
+  "tau": 0.04102496802806854,
+  "n_frames": 64,
+  "n_above_null": 6
+ },
+ {
+  "video": "UbIVqUDZOs0",
+  "question": "How many times does the sport of skipping appear in the video?",
+  "gold": "B",
+  "holistic": "D",
+  "candidates": [
+   "A. 3.",
+   "B. 2.",
+   "C. 4.",
+   "D. 1."
+  ],
+  "phrase": "the sport of skipping",
+  "numeric_options": {
+   "A": 3,
+   "B": 2,
+   "C": 4,
+   "D": 1
+  },
+  "count": 2,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": false,
+  "tau": 0.043088871985673904,
+  "n_frames": 64,
+  "n_above_null": 11
+ },
+ {
+  "video": "sf4qRY3h_eo",
+  "question": "How many times are rocket part separations shown in the video?",
+  "gold": "A",
+  "holistic": "A",
+  "candidates": [
+   "A. 3.",
+   "B. 2.",
+   "C. 4.",
+   "D. 1."
+  ],
+  "phrase": "are rocket part separations shown in the video",
+  "numeric_options": {
+   "A": 3,
+   "B": 2,
+   "C": 4,
+   "D": 1
+  },
+  "count": 0,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.041346222162246704,
+  "n_frames": 441,
+  "n_above_null": 0
+ },
+ {
+  "video": "UIvP4xyw9H8",
+  "question": "How many times does the play die?",
+  "gold": "B",
+  "holistic": "B",
+  "candidates": [
+   "A. 5.",
+   "B. 6.",
+   "C. 7.",
+   "D. 8."
+  ],
+  "phrase": "the play die",
+  "numeric_options": {
+   "A": 5,
+   "B": 6,
+   "C": 7,
+   "D": 8
+  },
+  "count": 0,
+  "letter": "A",
+  "pred_d2": "A",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.045477475970983505,
+  "n_frames": 337,
+  "n_above_null": 0
+ },
+ {
+  "video": "kjwjDjQupLc",
+  "question": "How many times has LOUISVILLE been ahead in the video?",
+  "gold": "C",
+  "holistic": "A",
+  "candidates": [
+   "A. 2.",
+   "B. 0.",
+   "C. 1.",
+   "D. 3."
+  ],
+  "phrase": "has LOUISVILLE been ahead in the video",
+  "numeric_options": {
+   "A": 2,
+   "B": 0,
+   "C": 1,
+   "D": 3
+  },
+  "count": 0,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.032984428107738495,
+  "n_frames": 180,
+  "n_above_null": 1
+ },
+ {
+  "video": "proINILL4X4",
+  "question": "How often do the people in the video take water breaks per workout?",
+  "gold": "B",
+  "holistic": "A",
+  "candidates": [
+   "A. 10 minutes.",
+   "B. 5 minutes.",
+   "C. 15 minutes.",
+   "D. No regular breaks."
+  ],
+  "phrase": "How often do the people in the video take water breaks per workout?",
+  "numeric_options": {
+   "A": 10,
+   "B": 5,
+   "C": 15,
+   "D": 0
+  },
+  "count": 6,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": false,
+  "tau": 0.05025768280029297,
+  "n_frames": 993,
+  "n_above_null": 25
+ },
+ {
+  "video": "yl5ZXQmrtP0",
+  "question": "How many times is the sun visible in the video?",
+  "gold": "B",
+  "holistic": "A",
+  "candidates": [
+   "A. 2.",
+   "B. 4.",
+   "C. 3.",
+   "D. 1."
+  ],
+  "phrase": "is the sun visible in the video",
+  "numeric_options": {
+   "A": 2,
+   "B": 4,
+   "C": 3,
+   "D": 1
+  },
+  "count": 1,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.039333660155534744,
+  "n_frames": 64,
+  "n_above_null": 4
+ },
+ {
+  "video": "gD0MvkDGAMg",
+  "question": "How many times does the instructor in the video appear in different scenarios?",
+  "gold": "B",
+  "holistic": "D",
+  "candidates": [
+   "A. 3.",
+   "B. 4.",
+   "C. 5.",
+   "D. 2."
+  ],
+  "phrase": "the instructor in the video",
+  "numeric_options": {
+   "A": 3,
+   "B": 4,
+   "C": 5,
+   "D": 2
+  },
+  "count": 1,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.04174456000328064,
+  "n_frames": 64,
+  "n_above_null": 4
+ },
+ {
+  "video": "PYqmI0Hiaho",
+  "question": "How many times did the No. 7 in red score in the video?",
+  "gold": "B",
+  "holistic": "B",
+  "candidates": [
+   "A. 3.",
+   "B. 2.",
+   "C. 4.",
+   "D. 5."
+  ],
+  "phrase": "the No. 7 in red score in the video",
+  "numeric_options": {
+   "A": 3,
+   "B": 2,
+   "C": 4,
+   "D": 5
+  },
+  "count": 0,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": true,
+  "tau": 0.036393944174051285,
+  "n_frames": 64,
+  "n_above_null": 2
+ },
+ {
+  "video": "MiPw-RZMHCQ",
+  "question": "How many times did the man in the video with no shirt on his upper body race?",
+  "gold": "C",
+  "holistic": "C",
+  "candidates": [
+   "A. 3.",
+   "B. 1.",
+   "C. 2.",
+   "D. 0."
+  ],
+  "phrase": "the man in the video with no shirt on his upper body race",
+  "numeric_options": {
+   "A": 3,
+   "B": 1,
+   "C": 2,
+   "D": 0
+  },
+  "count": 1,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.02357984334230423,
+  "n_frames": 64,
+  "n_above_null": 5
+ },
+ {
+  "video": "KIg4rprmO9Y",
+  "question": "How many times do news segments appear in this video?",
+  "gold": "C",
+  "holistic": "B",
+  "candidates": [
+   "A. 2.",
+   "B. 4.",
+   "C. 6.",
+   "D. 8."
+  ],
+  "phrase": "news segments",
+  "numeric_options": {
+   "A": 2,
+   "B": 4,
+   "C": 6,
+   "D": 8
+  },
+  "count": 3,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.06346210092306137,
+  "n_frames": 1515,
+  "n_above_null": 9
+ },
+ {
+  "video": "_T2Avd3tFHc",
+  "question": "How many times does the traveler in the video reunite with the old grandpa?",
+  "gold": "B",
+  "holistic": "A",
+  "candidates": [
+   "A. 4.",
+   "B. 3.",
+   "C. 2.",
+   "D. 5."
+  ],
+  "phrase": "the traveler in the video reunite with the old grandpa",
+  "numeric_options": {
+   "A": 4,
+   "B": 3,
+   "C": 2,
+   "D": 5
+  },
+  "count": 11,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.06931763887405396,
+  "n_frames": 922,
+  "n_above_null": 55
+ },
+ {
+  "video": "tiMaUSvlzIU",
+  "question": "How many times does the person in the video transfer the phone to another person?",
+  "gold": "B",
+  "holistic": "B",
+  "candidates": [
+   "A. 1.",
+   "B. 3.",
+   "C. 5.",
+   "D. 7."
+  ],
+  "phrase": "the person in the video transfer the phone to another person",
+  "numeric_options": {
+   "A": 1,
+   "B": 3,
+   "C": 5,
+   "D": 7
+  },
+  "count": 2,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": true,
+  "tau": 0.031123001128435135,
+  "n_frames": 64,
+  "n_above_null": 5
+ },
+ {
+  "video": "CHlJdMVLV2s",
+  "question": "How many times did the two athletes dive together at the same time in the video?",
+  "gold": "A",
+  "holistic": "A",
+  "candidates": [
+   "A. 3.",
+   "B. 4.",
+   "C. 6.",
+   "D. 8."
+  ],
+  "phrase": "the two athletes dive together at the same time in the video",
+  "numeric_options": {
+   "A": 3,
+   "B": 4,
+   "C": 6,
+   "D": 8
+  },
+  "count": 4,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.0316883847117424,
+  "n_frames": 64,
+  "n_above_null": 15
+ },
+ {
+  "video": "ufZMrlZRn8o",
+  "question": "As depicted in the video, how many times is the paper folded before cutting by scissors?",
+  "gold": "D",
+  "holistic": "A",
+  "candidates": [
+   "A. 4.",
+   "B. 5.",
+   "C. 6.",
+   "D. 7."
+  ],
+  "phrase": "is the paper folded before cutting by scissors",
+  "numeric_options": {
+   "A": 4,
+   "B": 5,
+   "C": 6,
+   "D": 7
+  },
+  "count": 0,
+  "letter": "A",
+  "pred_d2": "A",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.02779507450759411,
+  "n_frames": 64,
+  "n_above_null": 2
+ },
+ {
+  "video": "GPOv72Awo68",
+  "question": "How many times does Jacob Clifford appear alone in the video?",
+  "gold": "D",
+  "holistic": "D",
+  "candidates": [
+   "A. 4.",
+   "B. 10.",
+   "C. 8.",
+   "D. 6."
+  ],
+  "phrase": "Jacob Clifford",
+  "numeric_options": {
+   "A": 4,
+   "B": 10,
+   "C": 8,
+   "D": 6
+  },
+  "count": 1,
+  "letter": "A",
+  "pred_d2": "A",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.05775957554578781,
+  "n_frames": 342,
+  "n_above_null": 2
+ },
+ {
+  "video": "OApAF--FqLA",
+  "question": "How many times is Vi slain in this video?",
+  "gold": "A",
+  "holistic": "A",
+  "candidates": [
+   "A. 1.",
+   "B. 2.",
+   "C. 3.",
+   "D. 4."
+  ],
+  "phrase": "is Vi slain in this video",
+  "numeric_options": {
+   "A": 1,
+   "B": 2,
+   "C": 3,
+   "D": 4
+  },
+  "count": 0,
+  "letter": "A",
+  "pred_d2": "A",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": true,
+  "tau": 0.03381884843111038,
+  "n_frames": 273,
+  "n_above_null": 0
+ },
+ {
+  "video": "MQEcUPeAdFs",
+  "question": "In the Bench Press segment, how many times did the team in white shirts complete the bench press?",
+  "gold": "A",
+  "holistic": "D",
+  "candidates": [
+   "A. 75.",
+   "B. 52.",
+   "C. 57.",
+   "D. 42."
+  ],
+  "phrase": "the team in white shirts complete the bench press",
+  "numeric_options": {
+   "A": 75,
+   "B": 52,
+   "C": 57,
+   "D": 42
+  },
+  "count": 10,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.05628381669521332,
+  "n_frames": 405,
+  "n_above_null": 49
+ },
+ {
+  "video": "A30IuIjQYYg",
+  "question": "How many times does underwater photography appear in the video?",
+  "gold": "B",
+  "holistic": "B",
+  "candidates": [
+   "A. 1.",
+   "B. 2.",
+   "C. 3.",
+   "D. 4."
+  ],
+  "phrase": "underwater photography",
+  "numeric_options": {
+   "A": 1,
+   "B": 2,
+   "C": 3,
+   "D": 4
+  },
+  "count": 2,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": true,
+  "tau": 0.05561201274394989,
+  "n_frames": 125,
+  "n_above_null": 9
+ },
+ {
+  "video": "FMdEkj5HEqg",
+  "question": "How many times is the little boy on the right side of the planet when he visited the planet in his rocket?",
+  "gold": "B",
+  "holistic": "B",
+  "candidates": [
+   "A. 3.",
+   "B. 4.",
+   "C. 5.",
+   "D. 2."
+  ],
+  "phrase": "is the little boy on the right side of the planet when he visited the planet in his rocket",
+  "numeric_options": {
+   "A": 3,
+   "B": 4,
+   "C": 5,
+   "D": 2
+  },
+  "count": 3,
+  "letter": "A",
+  "pred_d2": "A",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.05070947855710983,
+  "n_frames": 343,
+  "n_above_null": 11
+ },
+ {
+  "video": "_aVHf_jmWk8",
+  "question": "How many times does the butterfly occur in this video?",
+  "gold": "B",
+  "holistic": "A",
+  "candidates": [
+   "A. 3.",
+   "B. 4.",
+   "C. 5.",
+   "D. 6."
+  ],
+  "phrase": "the butterfly",
+  "numeric_options": {
+   "A": 3,
+   "B": 4,
+   "C": 5,
+   "D": 6
+  },
+  "count": 2,
+  "letter": "A",
+  "pred_d2": "A",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.0366324856877327,
+  "n_frames": 64,
+  "n_above_null": 6
+ },
+ {
+  "video": "ejFVFtJdP3s",
+  "question": "How many times do the athletes in the event shown in the video need to touch the pool wall?",
+  "gold": "D",
+  "holistic": "D",
+  "candidates": [
+   "A. 0.",
+   "B. 1.",
+   "C. 3.",
+   "D. 2."
+  ],
+  "phrase": "the athletes in the event shown in the video need to touch the pool wall",
+  "numeric_options": {
+   "A": 0,
+   "B": 1,
+   "C": 3,
+   "D": 2
+  },
+  "count": 1,
+  "letter": "B",
+  "pred_d2": "B",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.030965743586421013,
+  "n_frames": 64,
+  "n_above_null": 3
+ },
+ {
+  "video": "kGR4r4Av1ig",
+  "question": "How many times does the player crash?",
+  "gold": "C",
+  "holistic": "C",
+  "candidates": [
+   "A. 4.",
+   "B. 3.",
+   "C. 2.",
+   "D. 1."
+  ],
+  "phrase": "the player crash",
+  "numeric_options": {
+   "A": 4,
+   "B": 3,
+   "C": 2,
+   "D": 1
+  },
+  "count": 0,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.04228685423731804,
+  "n_frames": 296,
+  "n_above_null": 2
+ },
+ {
+  "video": "UIX6f0xMQ2U",
+  "question": "How many times does the video show a long jump with a distance of 8 metres 53?",
+  "gold": "C",
+  "holistic": "C",
+  "candidates": [
+   "A. 2.",
+   "B. 4.",
+   "C. 3.",
+   "D. 6."
+  ],
+  "phrase": "the video show a long jump with a distance of 8 metres 53",
+  "numeric_options": {
+   "A": 2,
+   "B": 4,
+   "C": 3,
+   "D": 6
+  },
+  "count": 0,
+  "letter": "A",
+  "pred_d2": "A",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.04418831318616867,
+  "n_frames": 179,
+  "n_above_null": 0
+ },
+ {
+  "video": "JwxALozuKfY",
+  "question": "In the video, how many times does the male protagonist do hanging leg raises per set in the first phase of training?",
+  "gold": "C",
+  "holistic": "C",
+  "candidates": [
+   "A. 4.",
+   "B. 6.",
+   "C. 3.",
+   "D. 7."
+  ],
+  "phrase": "the male protagonist do hanging leg raises per set in the first phase of training",
+  "numeric_options": {
+   "A": 4,
+   "B": 6,
+   "C": 3,
+   "D": 7
+  },
+  "count": 7,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": true,
+  "tau": 0.05601353943347931,
+  "n_frames": 216,
+  "n_above_null": 25
+ },
+ {
+  "video": "pU_yyadYgG8",
+  "question": "How many times did Joeri appear when explaining the situation in the 1990s as described in the video?",
+  "gold": "A",
+  "holistic": "D",
+  "candidates": [
+   "A. 8.",
+   "B. 9.",
+   "C. 6.",
+   "D. 7."
+  ],
+  "phrase": "Joeri",
+  "numeric_options": {
+   "A": 8,
+   "B": 9,
+   "C": 6,
+   "D": 7
+  },
+  "count": 1,
+  "letter": "C",
+  "pred_d2": "C",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": false,
+  "correct_holistic": false,
+  "tau": 0.07271765917539597,
+  "n_frames": 1071,
+  "n_above_null": 4
+ },
+ {
+  "video": "sDWOsWawxPc",
+  "question": "How many times did champions break world records in the matches shown in the video?",
+  "gold": "D",
+  "holistic": "A",
+  "candidates": [
+   "A. 6.",
+   "B. 5.",
+   "C. 4.",
+   "D. 3."
+  ],
+  "phrase": "champions break world records in the matches shown in the video",
+  "numeric_options": {
+   "A": 6,
+   "B": 5,
+   "C": 4,
+   "D": 3
+  },
+  "count": 2,
+  "letter": "D",
+  "pred_d2": "D",
+  "noop": false,
+  "noop_reason": null,
+  "correct_d2": true,
+  "correct_holistic": false,
+  "tau": 0.05762378126382828,
+  "n_frames": 967,
+  "n_above_null": 5
+ }
+]

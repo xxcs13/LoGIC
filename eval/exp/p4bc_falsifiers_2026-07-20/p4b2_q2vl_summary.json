@@ -1,0 +1,19 @@
+{
+ "videomme_qwen2vl": {
+  "name": "VideoMME-Qwen2VL",
+  "n": 89,
+  "abstain": 0,
+  "repro_fireset_match": 89,
+  "fired_dep": 9,
+  "fired_var": 10,
+  "overlap": 8,
+  "union": 11,
+  "recover_either": 2,
+  "break_either": 1,
+  "net_either": 1,
+  "recover_both": 0,
+  "break_both": 0,
+  "identical_order": 63,
+  "mean_ktau": 0.550561797752809
+ }
+}

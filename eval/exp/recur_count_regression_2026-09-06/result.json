@@ -1,0 +1,12 @@
+{
+  "n_qualifying": 206,
+  "skipped": 0,
+  "total_scored": 206,
+  "old_correct": 163,
+  "new_correct": 163,
+  "delta_rows": 0,
+  "delta_pp": 0.0,
+  "regressions": [],
+  "gains": [],
+  "changed_same_verdict": []
+}

@@ -1,0 +1,143 @@
+{
+  "mlvu_own_baseline_2026-07-17/qwenvl25_7b/mlvu": {
+    "n_raw": 2175,
+    "n_deduped": 2170,
+    "n_dup_dropped": 5,
+    "pred_len_dist": {
+      "1": 2170
+    },
+    "answer_len_dist": {
+      "1": 2170
+    },
+    "non_single_letter_pred_rows": [],
+    "non_single_letter_answer_rows": [],
+    "false_positives": [],
+    "false_negatives": [],
+    "empty_none_multi_pred_rows": [],
+    "containment_overall": 0.7741935483870968,
+    "exact_overall": 0.7741935483870968,
+    "overall_delta": 0.0,
+    "per_task_type": {
+      "anomaly_reco": {
+        "containment_acc": 0.715,
+        "exact_acc": 0.715,
+        "delta": 0.0,
+        "n": 200
+      },
+      "count": {
+        "containment_acc": 0.8058252427184466,
+        "exact_acc": 0.8058252427184466,
+        "delta": 0.0,
+        "n": 206
+      },
+      "ego": {
+        "containment_acc": 0.617816091954023,
+        "exact_acc": 0.617816091954023,
+        "delta": 0.0,
+        "n": 348
+      },
+      "findNeedle": {
+        "containment_acc": 0.8169014084507042,
+        "exact_acc": 0.8169014084507042,
+        "delta": 0.0,
+        "n": 355
+      },
+      "order": {
+        "containment_acc": 0.8648648648648649,
+        "exact_acc": 0.8648648648648649,
+        "delta": 0.0,
+        "n": 259
+      },
+      "plotQA": {
+        "containment_acc": 0.7680890538033395,
+        "exact_acc": 0.7680890538033395,
+        "delta": 0.0,
+        "n": 539
+      },
+      "topic_reasoning": {
+        "containment_acc": 0.8669201520912547,
+        "exact_acc": 0.8669201520912547,
+        "delta": 0.0,
+        "n": 263
+      }
+    }
+  },
+  "videomme_own_baseline_qwen25vl_2026-07-18/qwenvl25_7b/videomme": {
+    "n_raw": 2700,
+    "n_deduped": 2700,
+    "n_dup_dropped": 0,
+    "pred_len_dist": {
+      "1": 2700
+    },
+    "answer_len_dist": {
+      "1": 2700
+    },
+    "non_single_letter_pred_rows": [],
+    "non_single_letter_answer_rows": [],
+    "false_positives": [],
+    "false_negatives": [],
+    "empty_none_multi_pred_rows": [],
+    "containment_overall": 0.7440740740740741,
+    "exact_overall": 0.7440740740740741,
+    "overall_delta": 0.0,
+    "per_task_type": {
+      "long": {
+        "containment_acc": 0.6988888888888889,
+        "exact_acc": 0.6988888888888889,
+        "delta": 0.0,
+        "n": 900
+      },
+      "medium": {
+        "containment_acc": 0.7422222222222222,
+        "exact_acc": 0.7422222222222222,
+        "delta": 0.0,
+        "n": 900
+      },
+      "short": {
+        "containment_acc": 0.7911111111111111,
+        "exact_acc": 0.7911111111111111,
+        "delta": 0.0,
+        "n": 900
+      }
+    }
+  },
+  "videomme_own_baseline_qwen2vl_2026-07-18/qwenvl2_7b/videomme": {
+    "n_raw": 2700,
+    "n_deduped": 2700,
+    "n_dup_dropped": 0,
+    "pred_len_dist": {
+      "1": 2700
+    },
+    "answer_len_dist": {
+      "1": 2700
+    },
+    "non_single_letter_pred_rows": [],
+    "non_single_letter_answer_rows": [],
+    "false_positives": [],
+    "false_negatives": [],
+    "empty_none_multi_pred_rows": [],
+    "containment_overall": 0.7074074074074074,
+    "exact_overall": 0.7074074074074074,
+    "overall_delta": 0.0,
+    "per_task_type": {
+      "long": {
+        "containment_acc": 0.6466666666666666,
+        "exact_acc": 0.6466666666666666,
+        "delta": 0.0,
+        "n": 900
+      },
+      "medium": {
+        "containment_acc": 0.7077777777777777,
+        "exact_acc": 0.7077777777777777,
+        "delta": 0.0,
+        "n": 900
+      },
+      "short": {
+        "containment_acc": 0.7677777777777778,
+        "exact_acc": 0.7677777777777778,
+        "delta": 0.0,
+        "n": 900
+      }
+    }
+  }
+}

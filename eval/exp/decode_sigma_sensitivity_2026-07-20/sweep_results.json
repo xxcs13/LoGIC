@@ -1,0 +1,463 @@
+{
+  "calibration": {
+    "n_checked": 7570,
+    "n_match": 7570,
+    "n_mismatch": 0,
+    "n_skipped": 0,
+    "mismatches": []
+  },
+  "dump_meta": {
+    "A": {
+      "label": "MLVU Q2.5",
+      "n_raw": 2175,
+      "n_dedup": 2170
+    },
+    "C": {
+      "label": "VMME Q2.5",
+      "n_raw": 2700,
+      "n_dedup": 2700
+    },
+    "D": {
+      "label": "VMME Q2VL",
+      "n_raw": 2700,
+      "n_dedup": 2700
+    }
+  },
+  "results": {
+    "A": {
+      "N": 2170,
+      "per_lambda": {
+        "0.25": {
+          "n_changed": 123,
+          "n_fixed": 49,
+          "n_broken": 56,
+          "net": -7,
+          "net_pp": -0.3225806451612903,
+          "stage_acc": 73.36405529953916,
+          "agreement": {
+            "n_changed": 99,
+            "n_fixed": 37,
+            "n_broken": 47,
+            "net": -10
+          },
+          "disagreement": {
+            "n_changed": 24,
+            "n_fixed": 12,
+            "n_broken": 9,
+            "net": 3
+          }
+        },
+        "0.5": {
+          "n_changed": 120,
+          "n_fixed": 50,
+          "n_broken": 48,
+          "net": 2,
+          "net_pp": 0.09216589861751152,
+          "stage_acc": 73.77880184331798,
+          "agreement": {
+            "n_changed": 85,
+            "n_fixed": 33,
+            "n_broken": 37,
+            "net": -4
+          },
+          "disagreement": {
+            "n_changed": 35,
+            "n_fixed": 17,
+            "n_broken": 11,
+            "net": 6
+          }
+        },
+        "0.75": {
+          "n_changed": 102,
+          "n_fixed": 41,
+          "n_broken": 46,
+          "net": -5,
+          "net_pp": -0.2304147465437788,
+          "stage_acc": 73.45622119815668,
+          "agreement": {
+            "n_changed": 62,
+            "n_fixed": 24,
+            "n_broken": 30,
+            "net": -6
+          },
+          "disagreement": {
+            "n_changed": 40,
+            "n_fixed": 17,
+            "n_broken": 16,
+            "net": 1
+          }
+        },
+        "1.0": {
+          "n_changed": 90,
+          "n_fixed": 36,
+          "n_broken": 42,
+          "net": -6,
+          "net_pp": -0.2764976958525346,
+          "stage_acc": 73.41013824884793,
+          "agreement": {
+            "n_changed": 46,
+            "n_fixed": 17,
+            "n_broken": 24,
+            "net": -7
+          },
+          "disagreement": {
+            "n_changed": 44,
+            "n_fixed": 19,
+            "n_broken": 18,
+            "net": 1
+          }
+        },
+        "1.25": {
+          "n_changed": 83,
+          "n_fixed": 32,
+          "n_broken": 39,
+          "net": -7,
+          "net_pp": -0.3225806451612903,
+          "stage_acc": 73.36405529953916,
+          "agreement": {
+            "n_changed": 38,
+            "n_fixed": 13,
+            "n_broken": 20,
+            "net": -7
+          },
+          "disagreement": {
+            "n_changed": 45,
+            "n_fixed": 19,
+            "n_broken": 19,
+            "net": 0
+          }
+        },
+        "1.5": {
+          "n_changed": 77,
+          "n_fixed": 32,
+          "n_broken": 34,
+          "net": -2,
+          "net_pp": -0.09216589861751152,
+          "stage_acc": 73.59447004608295,
+          "agreement": {
+            "n_changed": 30,
+            "n_fixed": 12,
+            "n_broken": 14,
+            "net": -2
+          },
+          "disagreement": {
+            "n_changed": 47,
+            "n_fixed": 20,
+            "n_broken": 20,
+            "net": 0
+          }
+        },
+        "2.0": {
+          "n_changed": 67,
+          "n_fixed": 29,
+          "n_broken": 30,
+          "net": -1,
+          "net_pp": -0.04608294930875576,
+          "stage_acc": 73.6405529953917,
+          "agreement": {
+            "n_changed": 18,
+            "n_fixed": 9,
+            "n_broken": 8,
+            "net": 1
+          },
+          "disagreement": {
+            "n_changed": 49,
+            "n_fixed": 20,
+            "n_broken": 22,
+            "net": -2
+          }
+        }
+      }
+    },
+    "C": {
+      "N": 2700,
+      "per_lambda": {
+        "0.25": {
+          "n_changed": 127,
+          "n_fixed": 52,
+          "n_broken": 39,
+          "net": 13,
+          "net_pp": 0.4814814814814815,
+          "stage_acc": 74.29629629629629,
+          "agreement": {
+            "n_changed": 103,
+            "n_fixed": 40,
+            "n_broken": 32,
+            "net": 8
+          },
+          "disagreement": {
+            "n_changed": 24,
+            "n_fixed": 12,
+            "n_broken": 7,
+            "net": 5
+          }
+        },
+        "0.5": {
+          "n_changed": 121,
+          "n_fixed": 49,
+          "n_broken": 38,
+          "net": 11,
+          "net_pp": 0.4074074074074074,
+          "stage_acc": 74.22222222222223,
+          "agreement": {
+            "n_changed": 84,
+            "n_fixed": 34,
+            "n_broken": 24,
+            "net": 10
+          },
+          "disagreement": {
+            "n_changed": 37,
+            "n_fixed": 15,
+            "n_broken": 14,
+            "net": 1
+          }
+        },
+        "0.75": {
+          "n_changed": 107,
+          "n_fixed": 44,
+          "n_broken": 35,
+          "net": 9,
+          "net_pp": 0.33333333333333337,
+          "stage_acc": 74.14814814814815,
+          "agreement": {
+            "n_changed": 61,
+            "n_fixed": 27,
+            "n_broken": 15,
+            "net": 12
+          },
+          "disagreement": {
+            "n_changed": 46,
+            "n_fixed": 17,
+            "n_broken": 20,
+            "net": -3
+          }
+        },
+        "1.0": {
+          "n_changed": 108,
+          "n_fixed": 45,
+          "n_broken": 33,
+          "net": 12,
+          "net_pp": 0.4444444444444444,
+          "stage_acc": 74.25925925925925,
+          "agreement": {
+            "n_changed": 55,
+            "n_fixed": 25,
+            "n_broken": 12,
+            "net": 13
+          },
+          "disagreement": {
+            "n_changed": 53,
+            "n_fixed": 20,
+            "n_broken": 21,
+            "net": -1
+          }
+        },
+        "1.25": {
+          "n_changed": 106,
+          "n_fixed": 43,
+          "n_broken": 33,
+          "net": 10,
+          "net_pp": 0.3703703703703704,
+          "stage_acc": 74.18518518518519,
+          "agreement": {
+            "n_changed": 48,
+            "n_fixed": 21,
+            "n_broken": 10,
+            "net": 11
+          },
+          "disagreement": {
+            "n_changed": 58,
+            "n_fixed": 22,
+            "n_broken": 23,
+            "net": -1
+          }
+        },
+        "1.5": {
+          "n_changed": 98,
+          "n_fixed": 39,
+          "n_broken": 31,
+          "net": 8,
+          "net_pp": 0.2962962962962963,
+          "stage_acc": 74.11111111111111,
+          "agreement": {
+            "n_changed": 37,
+            "n_fixed": 15,
+            "n_broken": 7,
+            "net": 8
+          },
+          "disagreement": {
+            "n_changed": 61,
+            "n_fixed": 24,
+            "n_broken": 24,
+            "net": 0
+          }
+        },
+        "2.0": {
+          "n_changed": 90,
+          "n_fixed": 37,
+          "n_broken": 27,
+          "net": 10,
+          "net_pp": 0.3703703703703704,
+          "stage_acc": 74.18518518518519,
+          "agreement": {
+            "n_changed": 26,
+            "n_fixed": 12,
+            "n_broken": 2,
+            "net": 10
+          },
+          "disagreement": {
+            "n_changed": 64,
+            "n_fixed": 25,
+            "n_broken": 25,
+            "net": 0
+          }
+        }
+      }
+    },
+    "D": {
+      "N": 2700,
+      "per_lambda": {
+        "0.25": {
+          "n_changed": 169,
+          "n_fixed": 65,
+          "n_broken": 65,
+          "net": 0,
+          "net_pp": 0.0,
+          "stage_acc": 70.33333333333334,
+          "agreement": {
+            "n_changed": 151,
+            "n_fixed": 59,
+            "n_broken": 54,
+            "net": 5
+          },
+          "disagreement": {
+            "n_changed": 18,
+            "n_fixed": 6,
+            "n_broken": 11,
+            "net": -5
+          }
+        },
+        "0.5": {
+          "n_changed": 148,
+          "n_fixed": 60,
+          "n_broken": 52,
+          "net": 8,
+          "net_pp": 0.2962962962962963,
+          "stage_acc": 70.62962962962963,
+          "agreement": {
+            "n_changed": 117,
+            "n_fixed": 46,
+            "n_broken": 39,
+            "net": 7
+          },
+          "disagreement": {
+            "n_changed": 31,
+            "n_fixed": 14,
+            "n_broken": 13,
+            "net": 1
+          }
+        },
+        "0.75": {
+          "n_changed": 141,
+          "n_fixed": 54,
+          "n_broken": 50,
+          "net": 4,
+          "net_pp": 0.14814814814814814,
+          "stage_acc": 70.48148148148148,
+          "agreement": {
+            "n_changed": 99,
+            "n_fixed": 37,
+            "n_broken": 34,
+            "net": 3
+          },
+          "disagreement": {
+            "n_changed": 42,
+            "n_fixed": 17,
+            "n_broken": 16,
+            "net": 1
+          }
+        },
+        "1.0": {
+          "n_changed": 120,
+          "n_fixed": 47,
+          "n_broken": 40,
+          "net": 7,
+          "net_pp": 0.25925925925925924,
+          "stage_acc": 70.5925925925926,
+          "agreement": {
+            "n_changed": 71,
+            "n_fixed": 28,
+            "n_broken": 20,
+            "net": 8
+          },
+          "disagreement": {
+            "n_changed": 49,
+            "n_fixed": 19,
+            "n_broken": 20,
+            "net": -1
+          }
+        },
+        "1.25": {
+          "n_changed": 108,
+          "n_fixed": 46,
+          "n_broken": 33,
+          "net": 13,
+          "net_pp": 0.4814814814814815,
+          "stage_acc": 70.81481481481482,
+          "agreement": {
+            "n_changed": 52,
+            "n_fixed": 24,
+            "n_broken": 12,
+            "net": 12
+          },
+          "disagreement": {
+            "n_changed": 56,
+            "n_fixed": 22,
+            "n_broken": 21,
+            "net": 1
+          }
+        },
+        "1.5": {
+          "n_changed": 97,
+          "n_fixed": 40,
+          "n_broken": 32,
+          "net": 8,
+          "net_pp": 0.2962962962962963,
+          "stage_acc": 70.62962962962963,
+          "agreement": {
+            "n_changed": 40,
+            "n_fixed": 18,
+            "n_broken": 10,
+            "net": 8
+          },
+          "disagreement": {
+            "n_changed": 57,
+            "n_fixed": 22,
+            "n_broken": 22,
+            "net": 0
+          }
+        },
+        "2.0": {
+          "n_changed": 86,
+          "n_fixed": 33,
+          "n_broken": 32,
+          "net": 1,
+          "net_pp": 0.037037037037037035,
+          "stage_acc": 70.37037037037037,
+          "agreement": {
+            "n_changed": 27,
+            "n_fixed": 11,
+            "n_broken": 8,
+            "net": 3
+          },
+          "disagreement": {
+            "n_changed": 59,
+            "n_fixed": 22,
+            "n_broken": 24,
+            "net": -2
+          }
+        }
+      }
+    }
+  }
+}

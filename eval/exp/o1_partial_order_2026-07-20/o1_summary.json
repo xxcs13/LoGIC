@@ -1,0 +1,47 @@
+{
+ "mlvu": {
+  "name": "MLVU",
+  "n": 259,
+  "repro_fireset_match": 258,
+  "fired_dep": 16,
+  "dump_fired": 17,
+  "o1_fires": 21,
+  "surv_dist": {
+   "0": 73,
+   "1": 158,
+   "2": 10,
+   "4": 2
+  },
+  "exactly_one": 158,
+  "surv_eq_holistic": 137,
+  "recover": 7,
+  "break_": 13,
+  "net": -6,
+  "acc_holistic": 210,
+  "acc_deployed": 223,
+  "acc_combined": 217
+ },
+ "videomme": {
+  "name": "VideoMME",
+  "n": 89,
+  "repro_fireset_match": 89,
+  "fired_dep": 8,
+  "dump_fired": 8,
+  "o1_fires": 9,
+  "surv_dist": {
+   "0": 34,
+   "1": 41,
+   "2": 5,
+   "3": 1
+  },
+  "exactly_one": 41,
+  "surv_eq_holistic": 32,
+  "recover": 3,
+  "break_": 3,
+  "net": 0,
+  "acc_holistic": 62,
+  "acc_deployed": 65,
+  "acc_combined": 65
+ },
+ "verdict": "KILLED"
+}
